@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Flores_WebApp1.props" />
+</Project>

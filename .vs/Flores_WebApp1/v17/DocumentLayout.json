@@ -1,0 +1,318 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\models\\gatepass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\models\\gatepass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\controllers\\gatepasscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\controllers\\gatepasscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|c:\\users\\84406-24226615\\source\\repos\\flores_webapp1\\flores_webapp1\\migrations\\20250901101219_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2B93A20-8584-42DF-BD46-F33301938027}|Flores_WebApp1\\Flores_WebApp1.csproj|solutionrelative:flores_webapp1\\migrations\\20250901101219_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GatePass.cs",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Models\\GatePass.cs",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Models\\GatePass.cs",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Models\\GatePass.cs",
+              "RelativeToolTip": "Flores_WebApp1\\Models\\GatePass.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T10:03:54.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GatePassController.cs",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Controllers\\GatePassController.cs",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Controllers\\GatePassController.cs",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Controllers\\GatePassController.cs",
+              "RelativeToolTip": "Flores_WebApp1\\Controllers\\GatePassController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T10:00:09.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Student\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Views\\Student\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Student\\Edit.cshtml",
+              "RelativeToolTip": "Flores_WebApp1\\Views\\Student\\Edit.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T10:25:06.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Flores_WebApp1\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T10:09:15.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Flores_WebApp1\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T10:03:46.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Models\\Student.cs",
+              "RelativeToolTip": "Flores_WebApp1\\Models\\Student.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T09:38:12.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Flores_WebApp1\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T09:44:12.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Student\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Views\\Student\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Student\\Delete.cshtml",
+              "RelativeToolTip": "Flores_WebApp1\\Views\\Student\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T10:05:42.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "Flores_WebApp1\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADEAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T09:57:50.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Flores_WebApp1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T09:42:49.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Views\\Student\\Details.cshtml",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "Flores_WebApp1\\Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T10:14:45.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "Flores_WebApp1\\Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAArwCoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T09:59:26.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Flores_WebApp1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwB4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T10:43:06.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Program.cs",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Program.cs",
+              "RelativeToolTip": "Flores_WebApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T09:28:57.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Flores_WebApp1\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T09:46:47.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\appsettings.json",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\appsettings.json",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\appsettings.json",
+              "RelativeToolTip": "Flores_WebApp1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-01T09:34:56.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\appsettings.Development.json",
+              "RelativeToolTip": "Flores_WebApp1\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-01T09:29:27.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20250901101219_initialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Migrations\\20250901101219_initialMigration.cs",
+              "RelativeDocumentMoniker": "Flores_WebApp1\\Migrations\\20250901101219_initialMigration.cs",
+              "ToolTip": "C:\\Users\\84406-24226615\\source\\repos\\Flores_WebApp1\\Flores_WebApp1\\Migrations\\20250901101219_initialMigration.cs",
+              "RelativeToolTip": "Flores_WebApp1\\Migrations\\20250901101219_initialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T10:12:19.634Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
